@@ -8,7 +8,7 @@ Hey, I'm Leonid. I make free open-source apps and small tools for Windows, macOS
 
 Fair warning: I build with a lot of help from AI, while handling design, decisions, and testing myself. If you'd rather skip AI-assisted software, totally fair, no hard feelings.
 
-### <img src="https://raw.githubusercontent.com/Smooveemaan/FTPeach/v0.8.0/src-tauri/icons/128x128.png" width="24" height="24" align="absmiddle" alt="">&nbsp; [FTPeach](https://github.com/Smooveemaan/FTPeach)
+## <img src="https://raw.githubusercontent.com/Smooveemaan/FTPeach/v0.8.0/src-tauri/icons/128x128.png" width="28" height="28" alt=""> [FTPeach](https://github.com/Smooveemaan/FTPeach)
 
 [![Latest release](https://img.shields.io/github/v/release/Smooveemaan/FTPeach)](https://github.com/Smooveemaan/FTPeach/releases/latest)
 [![GitHub stars](https://img.shields.io/github/stars/Smooveemaan/FTPeach?style=flat&label=stars&color=d29922)](https://github.com/Smooveemaan/FTPeach/stargazers)
