@@ -8,18 +8,25 @@ Hey! I make free open-source apps and small tools for Windows, macOS, and Linux,
 
 > Fair warning: I build with a lot of help from AI, while handling design, decisions, and testing myself. If you'd rather skip AI-assisted software, totally fair, no hard feelings.
 
---- 
+---
 
-### <img src="https://raw.githubusercontent.com/Smooveemaan/FTPeach/v0.8.0/src-tauri/icons/128x128.png" width="24" height="24" alt=""> [FTPeach](https://github.com/Smooveemaan/FTPeach)
-A desktop file transfer client for Windows, macOS, and Linux.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/badge-ftpeach-dark.svg">
+  <img src="assets/badge-ftpeach-light.svg" alt="FTPeach" height="36">
+</picture>
+
+A desktop file transfer client for Windows, macOS,<br>
+and Linux — **FTP**, **FTPS**, **SFTP**, and **WebDAV**.
 
 [![Latest release](https://img.shields.io/github/v/release/Smooveemaan/FTPeach)](https://github.com/Smooveemaan/FTPeach/releases/latest)
 [![GitHub stars](https://img.shields.io/github/stars/Smooveemaan/FTPeach?style=flat&label=stars&color=d29922)](https://github.com/Smooveemaan/FTPeach/stargazers)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://github.com/Smooveemaan/FTPeach/blob/master/LICENSE)
 
-[Website](https://ftpeach.com/) / [Download](https://github.com/Smooveemaan/FTPeach/releases/latest) / [Guide](https://ftpeach.com/guide/) / [Changelog](https://github.com/Smooveemaan/FTPeach/blob/master/CHANGELOG.md) / [Issues](https://github.com/Smooveemaan/FTPeach/issues)
+<a href="https://github.com/Smooveemaan/FTPeach/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-download-dark.svg"><img src="assets/btn-download-light.svg" alt="Download" height="32" align="absmiddle"></picture></a>&nbsp;&nbsp;<a href="https://ftpeach.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-website-dark.svg"><img src="assets/btn-website-light.svg" alt="Website" height="32" align="absmiddle"></picture></a>
 
---- 
+<sub><a href="https://github.com/Smooveemaan/FTPeach">GitHub</a> &middot; <a href="https://ftpeach.com/guide/">Guide</a> &middot; <a href="https://github.com/Smooveemaan/FTPeach/blob/master/CHANGELOG.md">Changelog</a> &middot; <a href="https://github.com/Smooveemaan/FTPeach/issues">Issues</a></sub>
+
+---
 
 ### Contact
 
