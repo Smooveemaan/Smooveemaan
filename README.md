@@ -10,18 +10,12 @@ Hey! I make free open-source apps and small tools for Windows, macOS, and Linux,
 
 ---
 
-<a href="https://github.com/Smooveemaan/FTPeach"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-ftpeach-dark.svg"><img src="assets/badge-ftpeach-light.svg" alt="FTPeach" height="36"></picture></a>
+<a href="https://github.com/Smooveemaan/FTPeach"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-ftpeach-dark.svg"><img src="assets/badge-ftpeach-light.svg" alt="FTPeach" height="36" align="absmiddle"></picture></a>&emsp;<a href="https://github.com/Smooveemaan/FTPeach/releases/latest"><img src="https://img.shields.io/github/v/release/Smooveemaan/FTPeach?label=release&color=c96f4a" alt="Latest release" align="absmiddle"></a> <a href="https://github.com/Smooveemaan/FTPeach/stargazers"><img src="https://img.shields.io/github/stars/Smooveemaan/FTPeach?style=flat&label=stars&color=9e7c38" alt="GitHub stars" align="absmiddle"></a> <a href="https://github.com/Smooveemaan/FTPeach/blob/master/LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-57606a.svg" alt="License: Apache-2.0" align="absmiddle"></a>
 
-A desktop file transfer client for Windows, macOS,<br>
-and Linux — **FTP**, **FTPS**, **SFTP**, and **WebDAV**.
+A desktop file transfer client for Windows, macOS, and Linux.<br>
+Supports FTP, FTPS, SFTP, and WebDAV.
 
-[![Latest release](https://img.shields.io/github/v/release/Smooveemaan/FTPeach)](https://github.com/Smooveemaan/FTPeach/releases/latest)
-[![GitHub stars](https://img.shields.io/github/stars/Smooveemaan/FTPeach?style=flat&label=stars&color=d29922)](https://github.com/Smooveemaan/FTPeach/stargazers)
-[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://github.com/Smooveemaan/FTPeach/blob/master/LICENSE)
-
-<a href="https://github.com/Smooveemaan/FTPeach/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-download-dark.svg"><img src="assets/btn-download-light.svg" alt="Download" height="32" align="absmiddle"></picture></a>
-
-<sub><a href="https://ftpeach.com/">Website</a> &middot; <a href="https://ftpeach.com/guide/">Guide</a> &middot; <a href="https://github.com/Smooveemaan/FTPeach/blob/master/CHANGELOG.md">Changelog</a> &middot; <a href="https://github.com/Smooveemaan/FTPeach/issues">Issues</a></sub>
+<a href="https://github.com/Smooveemaan/FTPeach/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-download-dark.svg"><img src="assets/btn-download-light.svg" alt="Download" height="36" align="absmiddle"></picture></a>&emsp;[Website](https://ftpeach.com/) · [Guide](https://ftpeach.com/guide/) · [Changelog](https://github.com/Smooveemaan/FTPeach/blob/master/CHANGELOG.md) · [Issues](https://github.com/Smooveemaan/FTPeach/issues)
 
 ---
 
