@@ -6,7 +6,8 @@
 
 Hey! I make free open-source apps and small tools for Windows, macOS, and Linux, mostly things I want to use myself.
 
-> Fair warning: I build with a lot of help from AI, while handling design, decisions, and testing myself. If you'd rather skip AI-assisted software, totally fair, no hard feelings ✌🏽
+> Fair warning: I build with a lot of help from AI, while handling design, decisions, and testing myself.<br>
+> If you'd rather skip AI-assisted software, totally fair, no hard feelings ✌🏽
 
 ---
 
