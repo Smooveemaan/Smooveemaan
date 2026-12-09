@@ -6,7 +6,7 @@
 
 Hey! I make free open-source apps and small tools for Windows, macOS, and Linux, mostly things I want to use myself.
 
-> Fair warning: I build with a lot of help from AI, while handling design, decisions, and testing myself. If you'd rather skip AI-assisted software, totally fair, no hard feelings.
+> Fair warning: I build with a lot of help from AI, while handling design, decisions, and testing myself. If you'd rather skip AI-assisted software, totally fair, no hard feelings ✌🏽
 
 ---
 
@@ -15,7 +15,7 @@ Hey! I make free open-source apps and small tools for Windows, macOS, and Linux,
 A desktop file transfer client for Windows, macOS, and Linux.<br>
 Supports FTP, FTPS, SFTP, and WebDAV.
 
-<a href="https://github.com/Smooveemaan/FTPeach/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-download-dark.svg"><img src="assets/btn-download-light.svg" alt="Download" height="36" align="absmiddle"></picture></a>&emsp;[Website](https://ftpeach.com/) · [Guide](https://ftpeach.com/guide/) · [Changelog](https://github.com/Smooveemaan/FTPeach/blob/master/CHANGELOG.md) · [Issues](https://github.com/Smooveemaan/FTPeach/issues)
+<a href="https://github.com/Smooveemaan/FTPeach/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-download-dark.svg"><img src="assets/btn-download-light.svg" alt="Download" height="36" align="absmiddle"></picture></a>&emsp;[Website](https://ftpeach.com/) · [Guide](https://ftpeach.com/guide/) · [Changelog](https://github.com/Smooveemaan/FTPeach/blob/master/CHANGELOG.md) · [Issues](https://github.com/Smooveemaan/FTPeach/issues) · **[support@ftpeach.com](mailto:support@ftpeach.com)**
 
 ---
 
@@ -23,7 +23,7 @@ Supports FTP, FTPS, SFTP, and WebDAV.
 
 <a href="https://discord.gg/hd3jy8zwzw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-discord-dark.svg"><img src="assets/btn-discord-light.svg" alt="Join Discord" height="36" align="absmiddle"></picture></a>&emsp;or email **[smooveemaan@gmail.com](mailto:smooveemaan@gmail.com)**
 
-### Support
+### Say thanks
 
 Everything here is free and open source. If something I made saved you time, a tip helps keep it going:
 
